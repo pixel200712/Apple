@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Apple Deals | Originales</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+    background: #000;
+    color: white;
+    overflow-x: hidden;
+}
+
+/* HERO */
+.hero {
+    position: relative;
+    height: 100vh;
+    background: url('https://images.unsplash.com/photo-1517336714731-489689fd1ca8') center/cover;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.7);
+}
+
+.hero-content {
+    position: relative;
+    text-align: center;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.apple-logo {
+    width: 70px;
+    filter: invert(1);
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 2.3rem;
+    letter-spacing: 2px;
+}
+
+.hero p {
+    color: #aaa;
+    margin: 15px 0;
+}
+
+/* CTA */
+.cta {
+    padding: 15px 40px;
+    background: #0071e3;
+    border-radius: 40px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+/* Pulse */
+.pulse {
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(0,113,227,0.6); }
+    70% { box-shadow: 0 0 0 20px rgba(0,113,227,0); }
+    100% { box-shadow: 0 0 0 0 rgba(0,113,227,0); }
+}
+
+/* BADGES */
+.badges {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 25px;
+    background: #111;
+}
+
+.badges span {
+    border: 1px solid #333;
+    padding: 10px 18px;
+    border-radius: 25px;
+}
+
+/* PRODUCTOS */
+.productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+    padding: 50px 20px;
+}
+
+.card {
+    background: #111;
+    border-radius: 20px;
+    padding: 30px;
+    text-align: center;
+    transition: transform 0.5s ease;
+}
+
+.card img {
+    width: 150px;
+    margin-bottom: 20px;
+}
+
+.desc {
+    color: #aaa;
+}
+
+.precio {
+    display: block;
+    margin-top: 12px;
+    font-size: 1.6rem;
+    color: #00aaff;
+    font-weight: bold;
+}
+
+/* FLOAT */
+.float {
+    animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0); }
+}
+
+/* URGENCIA */
+.urgencia {
+    background: #0071e3;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+/* FOOTER */
+.contacto {
+    text-align: center;
+    padding: 40px;
+}
+
+.contacto a {
+    background: #25D366;
+    padding: 15px 45px;
+    border-radius: 40px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+/* REVEAL */
+.reveal {
+    opacity: 0;
+    transform: translateY(60px);
+    transition: all 1s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+/* CONFIANZA */
+.confianza {
+    padding: 30px;
+    background: #111;
+}
+
+.confianza ul {
+    list-style: none;
+}
+
+.confianza li {
+    margin: 10px 0;
+}
+.img-box {
+    position: relative;
+    padding: 20px;
+}
+
+.img-box img {
+    width: 160px;
+    filter: drop-shadow(0 25px 40px rgba(0,0,0,0.6));
+    transition: transform 0.6s ease;
+}
+
+.card:hover .img-box img {
+    transform: scale(1.1) rotate(-2deg);
+}
+
+/* Glow suave */
+.img-box::after {
+    content: "";
+    position: absolute;
+    inset: 20px;
+    background: radial-gradient(circle, rgba(0,113,227,0.35), transparent 70%);
+    filter: blur(25px);
+    z-index: -1;
+}
+
+</style>
+</head>
+<body>
+
+<header class="hero reveal">
+    <div class="overlay"></div>
+    <div class="hero-content">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" class="apple-logo">
+        <h1>PRODUCTOS APPLE ORIGINALES</h1>
+        <p>Precios bajos · Stock limitado · Entrega inmediata</p>
+        <a href="#productos" class="cta pulse">VER OFERTAS</a>
+    </div>
+</header>
+
+<section class="badges reveal">
+    <span>✔️ Original</span>
+    <span>⚡ Entrega inmediata</span>
+    <span>🔥 Oferta limitada</span>
+</section>
+
+<section id="productos" class="productos">
+
+    <div class="card reveal float">
+      <div class="img-box">  <img src="https://i5.walmartimages.com/asr/1f1e0e95-f2cd-407d-9b6b-3fbae9432cef.635af4c2a43012e724c8ecf3d8bc0e26.jpeg?odnHeight=612&odnWidth=612&odnBg=FFFFFF">
+      </div>
+        <h2>AirPods Pro Max</h2>
+        <p class="desc">Audio premium · Cancelación total</p>
+        <span class="precio">$2,980</span>
+    </div>
+
+    <div class="card reveal float">
+    <div class="img-box">    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMzkPQ9TEg8U0SnkaqTDw7P98ZCQ3NHqeBl7J2bdKCoQ&s=10"></div>
+        <h2>AirPods Pro 2</h2>
+        <p class="desc">Audio espacial · ANC</p>
+        <span class="precio">$2,480</span>
+    </div>
+
+    <div class="card reveal float">
+       <div class="img-box"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQbhd5oeFrYUSffJfFFsvCfUKGT5ii7nCHDOUdGyoFeBp9hmn2p_MiMcM2&s=10"></div>
+        <h2>Apple Watch Hermes</h2>
+        <p class="desc">Lujo · Exclusivo</p>
+        <span class="precio">$960</span>
+    </div>
+    
+     <div class="card reveal float">
+        <div class="img-box"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwAjF1y_qJV42870R9H5cK4t3WaP4-kQrRuXXrq7NDboe-D1bdk7mHe9IZ&s=10"></div>
+        <h2>Kit Apple Nike</h2>
+        <p class="desc">Estilo deportivo · Rendimiento total</p>
+        <span class="precio">$1,480</span>
+    </div>
+    
+     <div class="card reveal float">
+      <div class="img-box">  <img src="https://cdsassets.apple.com/live/SZLF0YNV/images/sp/111863_airpods-3rdgen-2.png"></div>
+        <h2>AirPods 3ª Generación</h2>
+        <p class="desc">Sonido envolvente · Diseño moderno</p>
+        <span class="precio">$4,380</span>
+    </div>
+    
+</section>
+
+<section class="urgencia reveal">
+    <h2>⏰ ÚLTIMAS PIEZAS</h2>
+    <p>Se venden rápido</p>
+</section>
+
+<section class="confianza">
+    <h3>Compra segura</h3>
+    <ul>
+        <li>🔒 100% Original</li>
+        <li>📦 Revisión sin compromiso</li>
+        <li>📍 Entregas personales</li>
+        <li>💬 Atención directa por WhatsApp</li>
+    </ul>
+</section>
+
+<footer class="contacto reveal">
+    <p>📲 Pedido directo</p>
+    <a href="https://wa.me/527291330835">WhatsApp</a>
+</footer>
+
+<script>
+const reveals = document.querySelectorAll(".reveal");
+
+const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("active");
+        }
+    });
+}, { threshold: 0.2 });
+
+reveals.forEach(el => observer.observe(el));
+
+</script>
+</body>
+</html>
